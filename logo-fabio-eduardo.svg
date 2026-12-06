@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="120" viewBox="0 0 480 120">
+<rect width="480" height="120" fill="#14532d"/>
+<circle cx="60" cy="60" r="44" fill="none" stroke="#c9a227" stroke-width="3"/>
+<text x="60" y="80" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="700" fill="#2e7d5b" text-anchor="middle">&#936;</text>
+<text x="122" y="55" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" fill="#f7f3ea">Fábio Eduardo</text>
+<text x="122" y="86" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#d8bc7e" letter-spacing="3">PSICÓLOGO CRP 04/26553</text>
+</svg>
